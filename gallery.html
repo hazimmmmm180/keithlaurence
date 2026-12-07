@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gallery – Keith Laurence</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">   <!-- the CSS file -->
+</head>
+
+<body>
+
+<!-- ===== HEADER (same on every page) ===== -->
+<header>
+  <a class="logo" href="index.html">keith.laurence</a>
+
+  <nav>
+    <a href="index.html">Index</a>
+    <a href="background.html">Background</a>
+    <a href="skills.html">Skills</a>
+    <a href="achievement.html">Achievement</a>
+    <a href="gallery.html" class="active">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- The clock. js/script.js fills in these two boxes. -->
+  <div id="clock">
+    <span class="now">Current date &amp; time</span>
+    <span id="time">--:--:--</span>
+    <span id="date">Loading...</span>
+  </div>
+</header>
+
+
+<!-- ===== GALLERY PAGE ===== -->
+<section>
+  <div class="wrap">
+
+  <h2>Gallery</h2>
+  <p class="intro">A collection of memorable moments, meaningful experiences, and special memories captured throughout my journey. Each photograph tells a story, reflects a different experience, and represents the people, places, and moments that have made my journey meaningful.</p>
+
+  <!-- PHOTOS: 6 empty templates. To add a photo, replace the whole <span class="ph">...</span> with:
+       <img src="photos/photo1.jpg" alt="Photo 1">   (landscape only, e.g. 1600 x 900) -->
+  <h3 class="group"><span>📷 Photos</span></h3>
+<div class="gallery landscape">
+  <div class="tile"><img src="photos/1.jpg" alt="Photo 1"></div>
+  <div class="tile"><img src="photos/2.jpg" alt="Photo 2"></div>
+  <div class="tile"><img src="photos/3.jpg" alt="Photo 3"></div>
+  <div class="tile"><img src="photos/4.jpg" alt="Photo 4"></div>
+  <div class="tile"><img src="photos/5.jpg" alt="Photo 5"></div>
+  <div class="tile"><img src="photos/6.jpg" alt="Photo 6"></div>
+</div>
+
+  <!-- VIDEO: save your video as videos/video1.mp4 (or change the name in src below). -->
+  <h3 class="group"><span>🎬 Video</span></h3>
+  <div class="video-card">
+    <div class="video-frame empty">
+      <video controls preload="metadata" src="videos/aib.mp4"></video>
+      <div class="video-empty">
+        <div class="play-icon">▶</div>
+        <b>Your video will appear here</b>
+        <small>Save it as videos/video1.mp4</small>
+      </div>
+    </div>
+    <div class="video-info">
+      <div>
+        <h3>National Disgrace Video</h3>
+      </div>
+      <div class="video-tags"><span>🎓 UiTM Samarahan</span><span>📅 2025</span></div>
+    </div>
+  </div>
+  </div>
+</section>
+
+
+<!-- ===== FOOTER (same on every page) ===== -->
+<footer>
+  <!-- Replace [Our Name] with the name(s) of the students who built this website -->
+  <p>This website is developed to fulfill the requirement of IMD318 by Muhammad Hazim.</p>
+  <p class="copy">© 2026 Keith Laurence</p>
+</footer>
+
+<script src="js/script.js"></script>   <!-- the JavaScript file (clock + music) -->
+</body>
+</html>
